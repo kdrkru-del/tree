@@ -17,7 +17,7 @@ export const site = {
   region: 'Москва и Московская область',
   addressNote: 'Работы выполняются на территории заказчика.',
   metrikaId: 111453743,
-  leadEndpoint: 'https://zelsrez-leads.roman-k-0b3.workers.dev',
+  leadEndpoint: 'https://api.tehuchet24.ru/api/lead/tree',
   novofonScriptUrl: '',
   mailruDomainVerification: 'f9rjz68ZHMUYn266',
   yandexVerification: 'd04a7ff6136f9d5a'
